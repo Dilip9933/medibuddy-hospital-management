@@ -16,6 +16,8 @@ import PayBill from "./pages/PayBill";
 import DoctorLogin from "./pages/DoctorLogin";
 import DoctorDashboard from "./pages/DoctorDashboard";
 import DoctorBills from "./pages/DoctorBills";
+import DoctorAppointments from "./pages/DoctorAppointments";
+import DoctorPatients from "./pages/DoctorPatients";
 import AddMedicalRecord from "./pages/AddMedicalRecord";
 import AddPrescription from "./pages/AddPrescription";
 import CreateBill from "./pages/CreateBill";
@@ -332,6 +334,14 @@ function App() {
             path="/bills"
             element={<Bills />}
           />
+          <Route
+            path="/billing"
+            element={<Bills />}
+          />
+          <Route
+            path="/payments"
+            element={<Bills />}
+          />
 
           <Route
             path="/pay-bill"
@@ -356,6 +366,14 @@ function App() {
           <Route
             path="/doctor-bills"
             element={<DoctorBills />}
+          />
+          <Route
+            path="/doctor-appointments"
+            element={<DoctorAppointments />}
+          />
+          <Route
+            path="/doctor-patients"
+            element={<DoctorPatients />}
           />
 
           <Route
